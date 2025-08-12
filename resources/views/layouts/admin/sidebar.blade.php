@@ -88,7 +88,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="" class="nav-link" style="color: #f0f0f0;">
+                        <a href="{{route('laporan.index')}}" class="nav-link" style="color: #f0f0f0;">
                             <i class="nav-icon fas fa-calendar-alt" style="color: #f0f0f0;"></i>
                             <p>Laporan Perbulan</p>
                         </a>

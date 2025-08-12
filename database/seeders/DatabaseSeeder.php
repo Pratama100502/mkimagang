@@ -20,7 +20,7 @@ class DatabaseSeeder extends Seeder
         //     'name' => 'Test User',
         //     'email' => 'test@example.com',
         // ]);
-        DB::table('admin')->insert([
+        DB::table('peserta_magang')->insert([
             'nama' => 'Admin',
             'role' => 'admin',
             'email' => 'admin@gmail.com',

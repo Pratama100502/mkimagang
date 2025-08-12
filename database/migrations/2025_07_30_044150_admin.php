@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->string('password');
             $table->enum('role', ['admin','peserta'])->default('peserta');
+            $table->string('status')->default('aktif');
             $table->timestamps();
         });
     }

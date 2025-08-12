@@ -135,8 +135,8 @@ class PesertaMagangController extends Controller
             'tanggal_selesai' => 'required|date',
             'anggota' => 'nullable|array',
             'anggota.*.id' => 'sometimes|exists:anggota,id',
-            'anggota.*.nama' => 'required_with:anggota.*.no_hp',
-            'anggota.*.no_hp' => 'required_with:anggota.*.nama',
+            'anggota.*.nama_anggota' => 'required_with:anggota.*.no_hp_anggota',
+            'anggota.*.no_hp_anggota' => 'required_with:anggota.*.nama_anggota',
         ]);
 
         try {
@@ -196,7 +196,7 @@ class PesertaMagangController extends Controller
             return redirect()->back()->with('success', 'Data peserta dan anggota berhasil diupdate!');
         } catch (\Exception $e) {
             DB::rollback();
-            return redirect()->back()->with('error', 'Terjadi kesalahan saat menyimpan data.');
+            return redirect()->back()->with('error', $e->getMessage());
         }
     }
 

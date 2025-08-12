@@ -10,8 +10,8 @@ return new class extends Migration {
         Schema::create('anggota', function (Blueprint $table) {
             $table->id();
             $table->foreignId(column: 'ketua_id')->nullable()->constrained('peserta_magang')->onDelete('cascade');
-            $table->string('nama')->nullable();
-            $table->string('no_hp')->nullable();
+            $table->string('nama_anggota')->nullable();
+            $table->string('no_hp_anggota')->nullable();
             $table->timestamps();
         });
     }
